@@ -8,3 +8,47 @@
 body {
   font-family: Arial, sans-serif;
 }
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #555;
+  color: white;
+  padding: 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.logo p {
+  margin: 0;
+  font-size: 16px;
+  letter-spacing: 2px;
+}
+
+/* Nav Bar */
+nav {
+  display: flex;
+  gap: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 12px 20px;
+  text-transform: uppercase;
+}
+
+nav a:hover {
+  background-color: #808080;
+}
